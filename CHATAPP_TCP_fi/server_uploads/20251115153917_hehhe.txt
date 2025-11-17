@@ -1,0 +1,3 @@
+dotnet new webapp -o MyWebApp
+cd MyWebApp
+dotnet run

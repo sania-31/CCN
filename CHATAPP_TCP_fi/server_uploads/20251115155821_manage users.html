@@ -1,0 +1,199 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users | DevRoom Admin</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+<body>
+  <div class="dashboard-container">
+
+    <-- Sidebar -->
+    <!-- <aside class="sidebar">
+      <h2 class="sidebar-title"><i class="fa-solid fa-terminal"></i> DevRoom</h2>
+      <ul>
+        <li onclick="href='dashboard.html'"><i class="fa-solid fa-gauge"></i> Dashboard</li>
+        <li class="active"><i class="fa-solid fa-users"></i> Manage Users</li>
+        <li onclick="href='sessions.html'"><i class="fa-solid fa-code"></i> Sessions</li>
+        <li onclick="href='chat-logs.html'"><i class="fa-solid fa-comments"></i> Chat Logs</li>
+        <li><i class="fa-solid fa-right-from-bracket"></i> Logout</li>
+      </ul>
+    </aside>
+
+    <aside class="sidebar">
+  <h2 class="sidebar-title"><i class="fa-solid fa-terminal"></i> DevRoom</h2>
+  <ul>
+    <li class="active"><a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+    <li><a href="manage-users.html"><i class="fa-solid fa-users"></i> Manage Users</a></li>
+    <li><a href="sessions.html"><i class="fa-solid fa-code"></i> Sessions</a></li>
+    <li><a href="chat-logs.html"><i class="fa-solid fa-comments"></i> Chat Logs</a></li>
+    <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+  </ul>
+</aside> -->
+
+
+    <!-- Main Section -->
+    <!-- <main class="dashboard-main">
+      <header class="dashboard-header">
+        <h1>Manage Users</h1>
+        <p class="subtitle">View, delete, or block registered users</p>
+      </header>
+
+      <section class="table-section">
+        <table>
+          <thead>
+            <tr>
+              <th>Username</th>
+              <th>Email</th>
+              <th>Status</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="userTable">
+            <tr>
+              <td>Ali Khan</td>
+              <td>ali@example.com</td>
+              <td><span class="status active">Active</span></td>
+              <td>
+                <button class="btn-primary" onclick="blockUser('Ali Khan')">Block</button>
+                <button class="btn-danger" onclick="deleteUser('Ali Khan')">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Aisha Malik</td>
+              <td>aisha@example.com</td>
+              <td><span class="status offline">Blocked</span></td>
+              <td>
+                <button class="btn-primary" onclick="unblockUser('Aisha Malik')">Unblock</button>
+                <button class="btn-danger" onclick="deleteUser('Aisha Malik')">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script src="../js/manage-users.js"></script>
+</body>
+</html>
+ -->
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Manage Users | DevRoom Admin</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <-- Background Video -->
+  <!-- <video autoplay muted loop id="bgVideo">
+    <source src="../media/background.mp4" type="video/mp4">
+  </video>
+
+  <div class="dashboard-container">
+    <-- Sidebar -->
+    <!-- <aside class="sidebar">
+      <h2 class="sidebar-title"><i class="fa-solid fa-terminal"></i> DevRoom</h2>
+      <ul>
+        <li><a href="dashboard.html"><i class="fa-solid fa-gauge-high"></i> Dashboard</a></li>
+        <li class="active"><a href="#"><i class="fa-solid fa-users"></i> Manage Users</a></li>
+        <li><a href="chat-logs.html"><i class="fa-solid fa-comments"></i> Chat Logs</a></li>
+        <li><a href="code-sessions.html"><i class="fa-solid fa-code"></i> Code Sessions</a></li>
+        <li><a href="../login.html"><i class="fa-solid fa-right-from-bracket"></i> Logout</a></li>
+      </ul>
+    </aside> -->
+
+    <!-- Main Area -->
+    <!-- <main class="dashboard-main">
+      <header class="dashboard-header">
+        <h1>Manage Users</h1>
+        <p class="subtitle">View and control registered users</p>
+      </header> -->
+
+      <!-- User Table -->
+      <!-- <section class="table-section">
+        <h2>Registered Users</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Username</th>
+              <th>Email</th>
+              <th>Status</th>
+              <th>Action</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Ali Khan</td>
+              <td>ali@example.com</td>
+              <td><span class="status active">Active</span></td>
+              <td>
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+              </td>
+            </tr>
+            <tr>
+              <td>Aisha Malik</td>
+              <td>aisha@example.com</td>
+              <td><span class="status offline">Suspended</span></td>
+              <td>
+                <button class="edit-btn">Edit</button>
+                <button class="delete-btn">Delete</button>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    document.querySelectorAll('.delete-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        if (confirm("Are you sure you want to delete this user?")) {
+          btn.closest('tr').remove();
+          alert("User deleted successfully!");
+        }
+      });
+    });
+  </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

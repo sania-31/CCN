@@ -1,0 +1,448 @@
+[2025-10-26 00:02:32] === Server started ===
+[2025-10-26 00:02:49] Alayana joined the chat!
+[2025-10-26 00:03:06] Zuhaib joined the chat!
+[2025-10-26 00:03:47] Zuhaib: hello alyana
+[2025-10-26 00:03:56] Alayana: hi how are you
+[2025-10-26 00:04:06] Zuhaib: i am fine what about you
+[2025-10-26 00:04:16] Alayana: i am good
+[2025-10-26 00:20:43] === Server started ===
+[2025-10-26 00:21:08] SERVER: Aliciaaaaa joined the chat!
+[2025-10-26 00:21:08] SERVER: Aliciaaaaa joined the chat!
+[2025-10-26 00:21:28] SERVER: Denmark joined the chat!
+[2025-10-26 00:21:28] SERVER: Denmark joined the chat!
+[2025-10-26 00:21:46] Denmark: heloo
+[2025-10-26 00:21:50] Aliciaaaaa: hi
+[2025-10-26 00:21:58] Denmark: kya kr rhe ho
+[2025-10-26 00:22:05] Aliciaaaaa: nashta kr rha hoo
+[2025-10-26 00:22:20] Denmark: acha nashta krne k baad ccn ka proposal send krdena
+[2025-10-26 00:22:27] Aliciaaaaa: okay wait krta hoo
+[2025-10-26 00:29:02] === Server started ===
+[2025-10-26 00:29:14] SERVER: ayeza joined the chat!
+[2025-10-26 00:29:14] SERVER: ayeza joined the chat!
+[2025-10-26 00:29:32] SERVER: Danish joined the chat!
+[2025-10-26 00:29:32] SERVER: Danish joined the chat!
+[2025-10-26 00:29:56] Danish: hello ayez
+[2025-10-26 00:30:02] ayeza: hello
+[2025-10-26 00:30:12] Danish: send me project proposal
+[2025-10-26 00:30:18] ayeza: okay sending
+[2025-10-26 00:31:47] ayeza sent file: CCN_project_Proposal.docx (14047 bytes)
+[2025-10-26 00:34:06] SERVER: Danish left the chat!
+[2025-10-26 00:34:06] SERVER: Danish left the chat!
+[2025-10-26 00:34:08] SERVER: ayeza left the chat!
+[2025-10-26 00:34:08] SERVER: ayeza left the chat!
+[2025-10-27 11:00:49] === Server started ===
+[2025-10-27 11:01:10] SERVER: Alice joined the chat!
+[2025-10-27 11:01:10] SERVER: Alice joined the chat!
+[2025-10-27 11:01:32] SERVER: Bob joined the chat!
+[2025-10-27 11:01:32] SERVER: Bob joined the chat!
+[2025-10-27 11:01:54] Bob: hi
+[2025-10-27 11:02:00] Alice: hello
+[2025-10-27 11:02:10] Alice: can you send me the project proposal
+[2025-10-27 11:02:14] Bob: why not
+[2025-10-27 11:03:25] Bob sent file: CCN_project_Proposal.docx (14047 bytes)
+[2025-11-11 09:02:18] === Server started ===
+[2025-11-11 09:06:54] SERVER: laiba joined the chat!
+[2025-11-11 09:06:54] SERVER: laiba joined the chat!
+[2025-11-11 09:07:18] SERVER: muneeba joined the chat!
+[2025-11-11 09:07:18] SERVER: muneeba joined the chat!
+[2025-11-11 09:08:40] muneeba: hi
+[2025-11-11 09:08:57] laiba: hi
+[2025-11-11 09:12:20] SERVER: muneeba left the chat!
+[2025-11-11 09:12:20] SERVER: muneeba left the chat!
+[2025-11-11 09:19:43] === Server started ===
+[2025-11-11 09:20:13] SERVER: Saira joined the chat!
+[2025-11-11 09:20:13] SERVER: Saira joined the chat!
+[2025-11-11 09:20:43] SERVER: Samra joined the chat!
+[2025-11-11 09:20:43] SERVER: Samra joined the chat!
+[2025-11-11 09:21:59] Samra: hi
+[2025-11-11 09:22:07] Saira: hiu
+[2025-11-14 21:07:07] === Server started ===
+[2025-11-14 21:07:34] === Server started ===
+[2025-11-14 21:08:37] === Server started ===
+[2025-11-14 21:13:15] === Server started ===
+[2025-11-14 21:14:41] === Server started ===
+[2025-11-14 21:15:04] === Server started ===
+[2025-11-14 21:15:39] SERVER: sania joined the chat!
+[2025-11-14 21:15:39] SERVER: sania joined the chat!
+[2025-11-14 21:15:53] sania sent file: voice_20251114211553.wav (882058 bytes)
+[2025-11-14 21:17:09] SERVER: ayaan joined the chat!
+[2025-11-14 21:17:09] SERVER: ayaan joined the chat!
+[2025-11-14 21:17:12] ayaan: /hi
+[2025-11-14 21:17:28] sania: kese ho?
+[2025-11-14 21:17:35] ayaan: theek
+[2025-11-14 21:17:54] ayaan: /typing
+[2025-11-14 21:18:29] SERVER: ayaan left the chat!
+[2025-11-14 21:18:29] SERVER: ayaan left the chat!
+[2025-11-14 21:23:54] === Server started ===
+[2025-11-14 21:24:20] SERVER: amber joined the chat!
+[2025-11-14 21:24:20] SERVER: amber joined the chat!
+[2025-11-14 21:24:47] SERVER: sania joined the chat!
+[2025-11-14 21:24:47] SERVER: sania joined the chat!
+[2025-11-14 21:33:01] SERVER: sania left the chat!
+[2025-11-14 21:33:01] SERVER: sania left the chat!
+[2025-11-14 21:33:02] SERVER: amber left the chat!
+[2025-11-14 21:33:02] SERVER: amber left the chat!
+[2025-11-14 21:34:34] === Server started ===
+[2025-11-14 21:35:41] === Server started ===
+[2025-11-14 21:38:25] === Server started ===
+[2025-11-14 21:38:53] SERVER: sania joined the chat!
+[2025-11-14 21:38:53] [General] SERVER: sania joined the chat!
+[2025-11-14 21:39:50] SERVER: ayaan joined the chat!
+[2025-11-14 21:39:50] [General] SERVER: ayaan joined the chat!
+[2025-11-14 21:40:04] [General] ayaan: hi
+[2025-11-14 21:40:13] [General] sania: hi
+[2025-11-14 21:42:55] [General] ayaan: exit
+[2025-11-14 21:43:06] SERVER: sania left the chat!
+[2025-11-14 21:43:06] [General] SERVER: sania left the chat!
+[2025-11-14 21:44:44] SERVER: ayaan left the chat!
+[2025-11-14 21:44:44] [General] SERVER: ayaan left the chat!
+[2025-11-14 21:59:58] === Server started ===
+[2025-11-14 22:18:02] SERVER@general: sam left the chat.
+[2025-11-14 22:28:41] SERVER: ayaan joined the chat!
+[2025-11-14 22:29:53] SERVER: ayaan left the chat!
+[2025-11-14 22:31:41] === Server started ===
+[2025-11-14 22:42:19] === Server started ===
+[2025-11-14 22:43:03] === Server started ===
+[2025-11-14 23:01:49] sania joined.
+[2025-11-14 23:02:29] sam joined.
+[2025-11-14 23:04:03] sania disconnected.
+[2025-11-14 23:04:19] sam disconnected.
+[2025-11-14 23:04:36] sam disconnected.
+[2025-11-14 23:08:21] rancho disconnected.
+[2025-11-14 23:09:02] sam joined.
+[2025-11-14 23:09:06] sam disconnected.
+[2025-11-14 23:10:55] wam joined.
+[2025-11-14 23:22:43] sam disconnected.
+[2025-11-14 23:30:27] sam joined.
+[2025-11-14 23:31:07] farhan disconnected.
+[2025-11-14 23:31:34] wow joined.
+[2025-11-14 23:31:46] wow disconnected.
+[2025-11-14 23:40:32] sam disconnected.
+[2025-11-14 23:42:08] sm connected from ('10.125.36.208', 59375)
+[2025-11-14 23:45:05] waw disconnected
+[2025-11-14 23:45:58] balo connected from ('10.125.36.208', 59404)
+[2025-11-14 23:51:09] sm disconnected
+[2025-11-14 23:52:06] balo disconnected
+[2025-11-15 00:08:03] salam connected from ('10.125.36.208', 59525)
+[2025-11-15 00:09:31] qalam connected from ('10.125.36.208', 59528)
+[2025-11-15 00:11:30] qalam removed: client left
+[2025-11-15 00:12:21] sayan connected from ('10.125.36.208', 59538)
+[2025-11-15 00:12:56] sayan removed: client left
+[2025-11-15 14:35:50] abdul connected from ('10.125.36.208', 56556)
+[2025-11-15 14:36:21] sara connected from ('10.125.36.208', 56574)
+[2025-11-15 14:41:06] abdul removed: client left
+[2025-11-15 14:46:26] sam connected from ('10.125.36.208', 56743)
+[2025-11-15 14:56:06] sania connected from ('10.125.36.208', 56829)
+[2025-11-15 15:02:53] arman connected from ('10.125.36.208', 56891)
+[2025-11-15 15:03:07] ayaan removed (disconnected)
+[2025-11-15 15:03:53] ayaan connected from ('10.125.36.208', 56910)
+[2025-11-15 15:04:02] [default] ayaan: i
+[2025-11-15 15:04:13] [default] ayaan: hi
+[2025-11-15 15:04:22] ayaan sent file voice_20251115150422.wav to default
+[2025-11-15 15:05:12] ayaan sent file chatlogs.html to default
+[2025-11-15 15:05:32] [default] ayaan: ok bye
+[2025-11-15 15:05:38] ayaan removed (client left)
+[2025-11-15 15:06:00] arman removed (client left)
+[2025-11-15 15:09:13] ayaan connected from ('10.125.36.208', 56959)
+[2025-11-15 15:09:29] ayaan moved from default to games
+[2025-11-15 15:09:43] [games] ayaan: hi
+[2025-11-15 15:16:47] ayaan removed (disconnected)
+[2025-11-15 15:18:40] rancho connected from ('10.125.36.208', 57105)
+[2025-11-15 15:18:50] umer removed (disconnected)
+[2025-11-15 15:19:25] umer removed (disconnected)
+[2025-11-15 15:27:21] ayaan connected from ('10.125.36.208', 57200)
+[2025-11-15 15:27:59] rancho connected from ('10.125.36.208', 57202)
+[2025-11-15 15:28:13] [default] rancho: hi
+[2025-11-15 15:28:18] [default] ayaan: hi
+[2025-11-15 15:28:24] [default] ayaan: kese ho
+[2025-11-15 15:28:30] [default] rancho: theek
+[2025-11-15 15:28:38] rancho sent file voice_20251115152838.wav to default
+[2025-11-15 15:29:40] ayaan sent file lab 2 gdp.docx to default
+[2025-11-15 15:30:08] [default] ayaan: ok
+[2025-11-15 15:30:11] [default] rancho: bye
+[2025-11-15 15:30:15] [default] ayaan: bye
+[2025-11-15 15:31:46] umer connected from ('10.125.36.208', 57215)
+[2025-11-15 15:31:54] umer moved from default to gmaes
+[2025-11-15 15:32:09] [gmaes] umer: hi
+[2025-11-15 15:32:35] [gmaes] umer: how is going
+[2025-11-15 15:33:12] arman connected from ('10.125.36.208', 57242)
+[2025-11-15 15:33:20] arman moved from default to games
+[2025-11-15 15:33:48] umer moved from gmaes to games
+[2025-11-15 15:33:53] [games] arman: hi
+[2025-11-15 15:34:03] [games] arman: hi
+[2025-11-15 15:34:08] [games] umer: hi
+[2025-11-15 15:34:28] [default] ayaan: /remve gmaes
+[2025-11-15 15:34:36] [default] ayaan: /remove gmaes
+[2025-11-15 15:35:08] rancho removed (client left)
+[2025-11-15 15:36:14] ayaan removed (client left)
+[2025-11-15 15:36:27] arman removed (client left)
+[2025-11-15 15:36:35] umer removed (client left)
+[2025-11-15 15:37:11] ayaan connected from ('10.125.36.208', 57271)
+[2025-11-15 15:37:57] arman connected from ('10.125.36.208', 57272)
+[2025-11-15 15:38:08] ayaan sent file voice_20251115153808.wav to default
+[2025-11-15 15:38:23] [default] ayaan: best
+[2025-11-15 15:39:17] ayaan sent file hehhe.txt to default
+[2025-11-15 15:39:21] [default] ayaan: ok
+[2025-11-15 15:39:26] [default] arman: bye
+[2025-11-15 15:39:30] arman removed (client left)
+[2025-11-15 15:39:35] ayaan removed (client left)
+[2025-11-15 15:51:44] ayaan connected from ('10.125.36.208', 57335)
+[2025-11-15 15:51:51] [default] ayaan: /joind
+[2025-11-15 15:51:58] ayaan moved from default to games
+[2025-11-15 15:52:33] arman connected from ('10.125.36.208', 57337)
+[2025-11-15 15:52:43] arman moved from default to games
+[2025-11-15 15:52:53] ayaan removed (client left)
+[2025-11-15 15:53:44] nayab connected from ('10.125.36.208', 57341)
+[2025-11-15 15:54:03] arman removed (client left)
+[2025-11-15 15:55:12] nayab moved from default to netflix
+[2025-11-15 15:56:02] [netflix] nayab: /delroom netflix
+[2025-11-15 15:57:27] [netflix] nayab: hi
+[2025-11-15 15:57:36] nayab sent file voice_20251115155736.wav to netflix
+[2025-11-15 15:58:21] nayab sent file manage users.html to netflix
+[2025-11-15 15:58:29] nayab removed (client left)
+[2025-11-15 16:17:48] ayaan connected from ('10.125.36.208', 57418)
+[2025-11-15 16:18:02] arman connected from ('10.125.36.208', 57420)
+[2025-11-15 16:18:12] arman moved from default to games
+[2025-11-15 16:18:20] ayaan moved from default to games
+[2025-11-15 16:18:26] [games] arman: hi
+[2025-11-15 16:18:30] [games] ayaan: hi
+[2025-11-15 16:18:34] ayaan removed (client left)
+[2025-11-15 16:18:44] arman removed (client left)
+[2025-11-15 16:21:34] ayaan connected from ('10.125.36.208', 57435)
+[2025-11-15 16:21:49] arman connected from ('10.125.36.208', 57436)
+[2025-11-15 16:21:58] ayaan moved from default to games
+[2025-11-15 16:22:04] arman moved from default to games
+[2025-11-15 16:22:07] [games] ayaan: hi
+[2025-11-15 16:22:10] [games] arman: hi
+[2025-11-15 16:23:06] ayaan moved from games to default
+[2025-11-15 16:23:23] [games] arman: / left ga,es
+[2025-11-15 16:23:28] [games] arman: / left games
+[2025-11-15 16:23:30] [games] arman: bh
+[2025-11-15 16:23:41] [games] arman: \left games
+[2025-11-15 16:23:42] [games] arman: njasjhd
+[2025-11-15 16:23:53] arman moved from games to default
+[2025-11-15 16:23:56] [default] arman: hi
+[2025-11-15 16:24:20] ayaan removed (client left)
+[2025-11-15 16:24:25] arman removed (client left)
+[2025-11-15 16:30:50] ayaan connected from ('10.125.36.208', 57550)
+[2025-11-15 16:30:59] arman connected from ('10.125.36.208', 57551)
+[2025-11-15 16:32:02] [default] ayaan: hi
+[2025-11-15 16:32:19] arman moved from default to football
+[2025-11-15 16:33:06] nayab connected from ('10.125.36.208', 57559)
+[2025-11-15 16:33:15] [default] ayaan: hi
+[2025-11-15 16:33:36] ayaan moved from default to football
+[2025-11-15 16:34:07] [default] nayab: hi
+[2025-11-15 16:34:12] [football] arman: hi
+[2025-11-15 16:34:16] arman removed (client left)
+[2025-11-15 16:34:24] ayaan removed (client left)
+[2025-11-15 16:34:53] arman connected from ('10.125.36.208', 57582)
+[2025-11-15 16:35:20] arman moved from default to games
+[2025-11-15 16:35:27] [default] nayab: //join games
+[2025-11-15 16:35:32] [default] nayab: ji
+[2025-11-15 16:35:34] [games] arman: h
+[2025-11-15 16:35:52] arman moved from games to games
+[2025-11-15 16:35:55] [games] arman: hi
+[2025-11-15 16:36:00] [default] nayab: jo
+[2025-11-15 16:36:04] nayab moved from default to games
+[2025-11-15 16:36:08] [games] arman: hi
+[2025-11-15 16:36:13] [games] arman: hi
+[2025-11-15 16:36:17] [games] nayab: hi
+[2025-11-15 16:36:34] ayaan connected from ('10.125.36.208', 57587)
+[2025-11-15 16:36:36] [default] ayaan: hi
+[2025-11-15 16:36:47] [games] arman: /left games
+[2025-11-15 16:36:58] arman removed (client left)
+[2025-11-15 16:37:30] nayab removed (client left)
+[2025-11-15 16:53:19] ayaan connected from ('10.125.36.208', 57699)
+[2025-11-15 16:53:49] arman connected from ('10.125.36.208', 57701)
+[2025-11-15 16:54:14] nayab connected from ('10.125.36.208', 57705)
+[2025-11-15 16:54:31] ayaan moved from default to games
+[2025-11-15 16:54:41] arman moved from default to games
+[2025-11-15 16:54:57] [games] ayaan: hi
+[2025-11-15 16:55:04] [default] nayab: hi
+[2025-11-15 16:55:08] [games] arman: hi
+[2025-11-15 16:55:32] [default] nayab: /rroms
+[2025-11-15 16:55:45] [default] nayab: hi
+[2025-11-15 17:17:09] ayaan connected from ('10.125.36.208', 57830)
+[2025-11-15 17:17:42] nayab connected from ('10.125.36.208', 57832)
+[2025-11-15 17:18:09] arman connected from ('10.125.36.208', 57838)
+[2025-11-15 17:18:32] ayaan moved from default to games
+[2025-11-15 17:18:38] nayab moved from default to games
+[2025-11-15 17:18:44] [games] nayab: hi
+[2025-11-15 17:18:46] [games] ayaan: hi
+[2025-11-15 17:18:55] [default] arman: hi
+[2025-11-15 17:31:10] ayaan connected from ('10.125.36.208', 57939)
+[2025-11-15 17:31:21] nayab removed (disconnected)
+[2025-11-15 17:31:44] nayab removed (disconnected)
+[2025-11-15 17:33:22] nayab connected from ('10.125.36.208', 57991)
+[2025-11-15 17:33:36] [default] ayaan: hello
+[2025-11-15 17:35:09] arman connected from ('10.125.36.208', 58003)
+[2025-11-15 17:35:25] [default] ayaan: hi
+[2025-11-15 17:35:30] [default] nayab: hi'
+[2025-11-15 17:35:43] ayaan removed (disconnected)
+[2025-11-15 17:36:10] nayab connected from ('10.125.36.208', 58006)
+[2025-11-15 17:36:27] [default] nayab: hi
+[2025-11-15 17:36:31] [default] nayab: jo
+[2025-11-15 17:36:43] nayab removed (disconnected)
+[2025-11-15 17:37:09] arman removed (disconnected)
+[2025-11-15 17:37:10] nayab removed (disconnected)
+[2025-11-15 17:37:32] nayab connected from ('10.125.36.208', 58009)
+[2025-11-15 17:37:56] ayaan connected from ('10.125.36.208', 58011)
+[2025-11-15 17:38:18] arman connected from ('10.125.36.208', 58013)
+[2025-11-15 17:38:47] [default] nayab: hi
+[2025-11-15 17:38:52] [default] ayaan: hello
+[2025-11-15 17:38:58] ayaan moved from default to games
+[2025-11-15 17:39:04] [default] nayab: h/join games
+[2025-11-15 17:39:19] nayab moved from default to games
+[2025-11-15 17:39:23] [games] ayaan: hi
+[2025-11-15 17:39:28] ayaan removed (client left)
+[2025-11-15 17:39:44] nayab removed (client left)
+[2025-11-15 17:57:59] ayaan connected from ('10.125.36.208', 58215)
+[2025-11-15 17:58:30] arman connected from ('10.125.36.208', 58217)
+[2025-11-15 17:59:04] nayab connected from ('10.125.36.208', 58219)
+[2025-11-15 17:59:16] ayaan removed (disconnected)
+[2025-11-15 17:59:34] arman removed (disconnected)
+[2025-11-15 18:09:36] nayab removed (disconnected)
+[2025-11-15 18:11:27] ayaan connected from ('10.125.36.208', 58336)
+[2025-11-15 18:11:48] arman connected from ('10.125.36.208', 58339)
+[2025-11-15 18:12:13] nayab connected from ('10.125.36.208', 58348)
+[2025-11-15 18:12:25] [default] ayaan: hi
+[2025-11-15 18:12:29] [default] arman: hi
+[2025-11-15 18:12:40] ayaan moved from default to games
+[2025-11-15 18:12:46] [default] arman: .join games
+[2025-11-15 18:12:52] arman moved from default to games
+[2025-11-15 18:12:54] [games] ayaan: hi
+[2025-11-15 18:12:57] [games] arman: hi
+[2025-11-15 18:13:08] ayaan removed (client left)
+[2025-11-15 18:13:27] arman removed (client left)
+[2025-11-15 18:31:17] nayab removed (disconnected)
+[2025-11-15 18:50:00] nayab connected from ('10.125.36.208', 58708)
+[2025-11-15 18:50:25] ayaan connected from ('10.125.36.208', 58711)
+[2025-11-15 18:50:52] arman connected from ('10.125.36.208', 58714)
+[2025-11-15 18:51:13] [default] nayab: hi
+[2025-11-15 18:51:16] [default] ayaan: hi
+[2025-11-15 18:51:21] [default] arman: hi
+[2025-11-15 18:51:31] nayab moved from default to games
+[2025-11-15 18:51:46] ayaan moved from default to games
+[2025-11-15 18:51:49] [games] ayaan: hi
+[2025-11-15 18:51:54] [games] nayab: hi
+[2025-11-15 18:51:59] nayab left games, moved to default
+[2025-11-15 18:52:14] ayaan sent file voice_20251115185214.wav to games
+[2025-11-15 18:52:26] nayab moved from default to games
+[2025-11-15 18:52:37] ayaan sent file voice_20251115185237.wav to games
+[2025-11-15 18:52:43] [games] nayab: ok
+[2025-11-15 18:52:47] nayab left games, moved to default
+[2025-11-15 18:52:54] [games] ayaan: bye
+[2025-11-15 18:52:57] ayaan left games, moved to default
+[2025-11-15 18:53:02] [default] nayab: hi
+[2025-11-15 18:53:12] arman left default, moved to default
+[2025-11-15 18:53:12] arman removed (disconnected)
+[2025-11-15 18:53:21] ayaan left default, moved to default
+[2025-11-15 18:53:21] ayaan removed (disconnected)
+[2025-11-15 18:53:26] nayab left default, moved to default
+[2025-11-15 18:53:26] nayab removed (disconnected)
+[2025-11-15 18:55:16] ayaan connected from ('10.125.36.208', 58738)
+[2025-11-15 18:56:00] nayab connected from ('10.125.36.208', 58740)
+[2025-11-15 18:56:15] [default] nayab: hi
+[2025-11-15 18:56:19] [default] ayaan: hi
+[2025-11-15 18:56:54] ayaan sent file style.css to default
+[2025-11-15 18:57:06] [default] nayab: ok
+[2025-11-15 18:57:28] ayaan left default, moved to default
+[2025-11-15 18:57:49] ayaan left default, moved to default
+[2025-11-15 18:57:49] ayaan removed (disconnected)
+[2025-11-15 18:59:51] [default] nayab: hi
+[2025-11-15 19:11:16] ayaan connected from ('10.125.36.208', 58853)
+[2025-11-15 19:11:23] [default] nayab: hi
+[2025-11-15 19:11:26] [default] ayaan: hi
+[2025-11-15 19:11:29] ayaan left default, moved to default
+[2025-11-15 19:11:37] ayaan removed (disconnected)
+[2025-11-15 19:11:37] nayab removed (disconnected)
+[2025-11-15 19:14:42] ayaan connected from ('10.125.36.208', 58862)
+[2025-11-15 19:15:06] arman connected from ('10.125.36.208', 58864)
+[2025-11-15 19:15:39] nayab connected from ('10.125.36.208', 58866)
+[2025-11-15 19:15:52] [default] ayaan: hi
+[2025-11-15 19:15:55] [default] arman: hi
+[2025-11-15 19:15:59] [default] nayab: hi
+[2025-11-15 19:16:39] ayaan sent file voice_20251115191639.wav to default
+[2025-11-15 19:17:45] arman sent file voice_20251115191745.wav to default
+[2025-11-15 19:18:17] ayaan moved from default to games
+[2025-11-15 19:18:30] arman moved from default to games
+[2025-11-15 19:18:33] [games] ayaan: hi
+[2025-11-15 19:18:36] [games] arman: hi
+[2025-11-15 19:18:47] arman removed (quit)
+[2025-11-15 19:18:59] ayaan left games, moved to default
+[2025-11-15 21:37:56] usman connected from ('10.125.36.208', 59586)
+[2025-11-15 21:38:25] [monitor] timeout for usman
+[2025-11-15 21:38:25] usman removed (heartbeat timeout)
+[2025-11-15 21:38:25] usman removed (disconnected)
+[2025-11-15 21:38:31] nayab connected from ('10.125.36.208', 59590)
+[2025-11-15 21:38:46] nayab sent file voice_1763224726.wav to default
+[2025-11-15 21:39:13] [monitor] timeout for nayab
+[2025-11-15 21:39:13] nayab removed (heartbeat timeout)
+[2025-11-15 21:39:13] nayab removed (disconnected)
+[2025-11-15 21:40:39] usman connected from ('10.125.36.208', 59612)
+[2025-11-15 21:40:46] ayaan connected from ('10.125.36.208', 59614)
+[2025-11-15 21:41:13] ayaan sent file voice_20251115214113.wav to default
+[2025-11-15 21:41:16] [default] usman: hi
+[2025-11-15 21:41:28] usman moved from default to games
+[2025-11-15 21:41:33] ayaan moved from default to games
+[2025-11-15 21:41:36] [games] usman: hi
+[2025-11-15 21:41:38] [games] ayaan: hi
+[2025-11-15 21:41:43] ayaan left games, moved to default
+[2025-11-15 21:41:47] usman left games, moved to default
+[2025-11-15 21:41:50] [default] usman: hi
+[2025-11-15 21:41:53] [default] ayaan: hi
+[2025-11-15 21:41:57] ayaan left default, moved to default
+[2025-11-15 21:42:15] usman left default, moved to default
+[2025-11-15 21:42:15] usman removed (disconnected)
+[2025-11-15 21:42:22] ayaan left default, moved to default
+[2025-11-15 21:42:22] ayaan removed (disconnected)
+[2025-11-15 22:08:31] ayaan connected from ('10.125.36.208', 59918)
+[2025-11-15 22:08:49] nayab connected from ('10.125.36.208', 59920)
+[2025-11-15 22:09:06] arman connected from ('10.125.36.208', 59922)
+[2025-11-15 22:09:18] [default] ayaan: hi
+[2025-11-15 22:09:24] [default] nayab: hi
+[2025-11-15 22:09:30] [default] arman: hi
+[2025-11-15 22:09:39] [default] ayaan: hi
+[2025-11-15 22:09:58] ayaan removed (disconnected)
+[2025-11-15 22:09:58] nayab removed (disconnected)
+[2025-11-15 22:09:59] arman removed (disconnected)
+[2025-11-15 22:41:59] ayaan connected from ('10.125.36.208', 60050)
+[2025-11-15 22:42:33] arman connected from ('10.125.36.208', 60053)
+[2025-11-15 22:43:03] nayab connected from ('10.125.36.208', 60055)
+[2025-11-15 22:43:18] [default] ayaan: hi
+[2025-11-15 22:43:24] [default] arman: hi
+[2025-11-15 22:43:33] ayaan moved from default to games
+[2025-11-15 22:43:37] [default] arman: .join games
+[2025-11-15 22:43:43] arman moved from default to games
+[2025-11-15 22:43:48] [default] nayab: hi
+[2025-11-15 22:43:52] [games] ayaan: hi
+[2025-11-15 22:44:02] arman sent file voice_20251115224402.wav to games
+[2025-11-15 22:44:23] [games] arman: ok
+[2025-11-15 22:44:27] arman left games, moved to default
+[2025-11-15 22:44:41] ayaan left games, moved to default
+[2025-11-15 22:59:35] nayab connected from ('10.125.36.208', 60139)
+[2025-11-15 22:59:46] ayaan connected from ('10.125.36.208', 60141)
+[2025-11-15 23:00:07] arman connected from ('10.125.36.208', 60145)
+[2025-11-15 23:00:23] [default] nayab: hi
+[2025-11-15 23:00:26] [default] ayaan: hi
+[2025-11-15 23:00:29] [default] arman: hi
+[2025-11-15 23:00:39] nayab sent file voice_20251115230039.wav to default
+[2025-11-15 23:01:03] [default] ayaan: ho
+[2025-11-15 23:01:28] ayaan sent file style.css to default
+[2025-11-15 23:01:34] [default] ayaan: ok
+[2025-11-15 23:01:42] [default] nayab: /jpin games
+[2025-11-15 23:01:49] nayab moved from default to games
+[2025-11-15 23:01:57] [default] ayaan: join games
+[2025-11-17 11:03:57] saima connected from ('10.19.109.208', 53131)
+[2025-11-17 11:04:23] ali connected from ('10.19.109.208', 53138)
+[2025-11-17 11:04:46] [default] saima: hi
+[2025-11-17 11:04:50] [default] ali: hi
+[2025-11-17 11:05:04] ali sent file voice_20251117110504.wav to default
+[2025-11-17 11:05:48] ali moved from default to games
+[2025-11-17 11:05:59] [games] ali: hi
+[2025-11-17 11:06:13] saima moved from default to games
+[2025-11-17 11:06:15] [games] saima: hi
+[2025-11-17 11:06:36] ali left games, moved to default
+[2025-11-17 11:06:36] ali removed (disconnected)
+[2025-11-17 11:06:50] saima left games, moved to default
+[2025-11-17 11:06:50] saima removed (disconnected)
